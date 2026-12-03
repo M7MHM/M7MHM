@@ -1,4 +1,4 @@
-```
+
 # Hi, I'm Mahmoud
 
 **Backend Engineer** building with **.NET**. I like clean architecture, domain modeling, and systems that keep working when parts fail.
